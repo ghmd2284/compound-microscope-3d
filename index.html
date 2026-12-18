@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OptiLab CM-400 — Interactive 3D Compound Microscope</title>
+    <meta
+      name="description"
+      content="Interactive 3D compound laboratory microscope with staged mechanical teardown, working optical turret, coaxial focus, mechanical stage, condenser iris, and live eyepiece specimen simulation."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="app">
+      <div id="viewport-root" aria-label="Interactive 3D compound microscope viewport"></div>
+      <div id="labels-layer" aria-hidden="true"></div>
+      <div id="hud-root"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
